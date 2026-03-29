@@ -1,0 +1,19 @@
+# Environments
+venv/
+env/
+.env
+
+# Python Caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Audio processing temp files
+ai-service/temp_audio/
+*.wav
+*.mp3
+*.mp4
+ai-service/concat_list.txt
+
+# OS generated files
+.DS_Store
