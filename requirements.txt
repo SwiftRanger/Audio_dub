@@ -1,0 +1,26 @@
+# --- Core API & Frontend ---
+fastapi
+uvicorn
+python-multipart
+streamlit
+
+# --- Audio Processing ---
+ffmpeg-python
+pydub
+
+# --- Machine Learning Models ---
+torch==2.5.1
+torchaudio==2.5.1
+torchvision==0.20.1
+openai-whisper
+
+# --- Diarization (Strictly Pinned to prevent cuDNN/NumPy crashes) ---
+pyannote.audio==3.1.1
+numpy<2.0.0
+huggingface-hub==0.24.0
+transformers==4.39.3
+
+# --- Translation & TTS ---
+g4f
+deep-translator
+edge-tts
